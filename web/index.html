@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!-- SEO URLs: https://jahidi.me/ -->
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+
+  <!-- Primary Meta Tags -->
+  <title>Jahidi Hasan — Flutter Developer Portfolio</title>
+  <meta name="title" content="Jahidi Hasan — Flutter Developer Portfolio">
+  <meta name="description" content="Flutter developer portfolio showcasing cross-platform apps, web projects & mobile development. Flutter Developer specializing in Dart, View projects, experience & certifications.">
+  <meta name="keywords" content="Flutter developer portfolio, Flutter web developer, Jahidi Hasan, Dart developer, Flutter portfolio Bangladesh, cross-platform developer, mobile app developer">
+  <meta name="author" content="Jahidi Hasan">
+  <meta name="theme-color" content="#0D9488">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jahidi.me/">
+  <meta property="og:title" content="Jahidi Hasan — Flutter Developer Portfolio">
+  <meta property="og:description" content="Flutter developer portfolio — cross-platform apps, web & mobile. Flutter Developer with Dart,Projects, experience & certifications.">
+  <meta property="og:image" content="https://jahidi.me/icons/Icon-512.png">
+  <meta property="og:image:alt" content="Jahidi Hasan - Flutter Developer Portfolio">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Jahidi Hasan Portfolio">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://Jahidi.me/">
+  <meta name="twitter:title" content="Jahidi Hasan — Flutter Developer Portfolio">
+  <meta name="twitter:description" content="Flutter developer portfolio — cross-platform apps, web & mobile. Flutter Developer. View projects, experience & certifications.">
+  <meta name="twitter:image" content="https://jahidi.me/icons/Icon-512.png">
+  <meta name="twitter:creator" content="@jahidi2556">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://jahidi.me/">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Jahidi Hasan">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://jahidi.me/#person",
+        "name": "Jahidi Hasan",
+        "jobTitle": "Flutter Developer",
+        "description": "Flutter developer specializing in cross-platform apps, web and mobile development. Expertise in Flutter, Dart.",
+        "url": "https://jahidi.me/",
+        "image": "https://jahidi.me/icons/Icon-512.png",
+        "sameAs": [
+          "https://github.com/swe_jahidi",
+          "https://www.linkedin.com/in/swe_jahidi-58ab1b1a4/",
+          "https://twitter.com/jahidi22556",
+          "https://medium.com/@ben75930",
+          "https://stackoverflow.com/users/12164724/shashi-msp"
+        ],
+        "knowsAbout": ["Flutter", "Dart", "Mobile Development", "Web Development"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://jahidi.me/#website",
+        "url": "https://jahidi.me/",
+        "name": "Jahidi Hasan — Flutter Developer Portfolio",
+        "description": "Flutter developer portfolio showcasing projects, experience, certifications and skills in cross-platform development.",
+        "publisher": { "@id": "https://jahidi.me/#person" },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "ProfilePage",
+        "dateModified": "2025-01-01",
+        "mainEntity": { "@id": "https://jahidi.me/#person" },
+        "about": "Flutter developer portfolio with projects, experience, awards and certifications"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0C0C0F;
+        --bg-subtle: #141419;
+        --accent: #5EEAD4;
+        --text: #F2F2F5;
+        --text-muted: #A0A0B0;
+      }
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #FAFAFA;
+        --bg-subtle: #F3F4F6;
+        --accent: #0D9488;
+        --text: #111827;
+        --text-muted: #6B7280;
+      }
+    }
+
+    #loading {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #loading-content {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .name {
+      font-size: clamp(1.75rem, 5vw, 2.5rem);
+      font-weight: 600;
+      color: var(--text);
+      letter-spacing: -0.03em;
+      margin-bottom: 0.25rem;
+    }
+
+    .designation {
+      font-size: clamp(0.875rem, 2.5vw, 1rem);
+      color: var(--accent);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 2.5rem;
+    }
+
+    .loader {
+      display: flex;
+      gap: 6px;
+      justify-content: center;
+    }
+
+    .loader-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: pulse 1.4s ease-in-out infinite both;
+    }
+
+    .loader-dot:nth-child(1) { animation-delay: 0s; }
+    .loader-dot:nth-child(2) { animation-delay: 0.2s; }
+    .loader-dot:nth-child(3) { animation-delay: 0.4s; }
+
+    @keyframes pulse {
+      0%, 80%, 100% {
+        transform: scale(0.6);
+        opacity: 0.5;
+      }
+      40% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">
+    <div id="loading-content">
+      <div class="name">Jahidi Hasan</div>
+      <div class="designation">Flutter Developer</div>
+      <div class="loader">
+        <span class="loader-dot"></span>
+        <span class="loader-dot"></span>
+        <span class="loader-dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
